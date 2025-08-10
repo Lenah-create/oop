@@ -1,11 +1,14 @@
-# main.py
-from polymorphism_demo import Circle, Rectangle
+from polymorphism_demo import Shape, Rectangle, Circle
 
-# Create objects
-circle = Circle(5)
-rectangle = Rectangle(4, 6)
+def main():
+    shapes = [
+        Rectangle(10, 5),
+        Circle(7)
+    ]
 
-# Display areas
-print("Circle Area:", circle.area())
-print("Rectangle Area:", rectangle.area())
+    for shape in shapes:
+        print(f"The area of the {shape.__class__.__name__} is: {shape.area()}")
+
+if __name__ == "__main__":
+    main()
 
